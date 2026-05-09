@@ -99,6 +99,11 @@ a {
   transition: color var(--duration-fast) var(--ease-smooth);
 }
 
+:focus-visible {
+  outline: 3px solid var(--coral-glow);
+  outline-offset: 4px;
+}
+
 ul,
 ol {
   list-style: none;
@@ -554,6 +559,12 @@ p {
   transform: translateX(4px);
 }
 
+@media (min-width: 1025px) {
+  .brand-cards--three {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* ============================================
    CONTENT SECTIONS
    ============================================ */
@@ -973,6 +984,15 @@ p {
   margin-bottom: var(--space-sm);
 }
 
+.contact-card__logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: var(--space-sm);
+  border: 2px solid var(--sand-dark);
+}
+
 .contact-card__title {
   font-size: 1.2rem;
   margin-bottom: var(--space-xs);
@@ -1240,8 +1260,17 @@ p {
     color: var(--white);
   }
 
+  .nav__link {
+    font-size: 1rem;
+    padding: 0.65rem 0;
+  }
+
   .nav__hamburger {
     display: flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
   }
 
   .brand-cards {
@@ -1297,6 +1326,15 @@ p {
   .section {
     padding: var(--space-xl) 0;
   }
+
+  .container {
+    padding: 0 var(--space-sm);
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 /* --- Overlay for mobile nav --- */
@@ -1329,5 +1367,27 @@ p {
   100% {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero__bg,
+  .marquee,
+  .hero__scroll-hint::after {
+    animation: none !important;
+  }
+
+  .parallax-bg {
+    background-attachment: scroll;
+    transform: none !important;
   }
 }

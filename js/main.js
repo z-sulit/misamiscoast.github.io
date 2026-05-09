@@ -54,32 +54,44 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelector('.nav__links');
   const navOverlay = document.querySelector('.nav-overlay');
 
+  function closeMobileNav() {
+    if (!hamburger || !navLinks) return;
+    hamburger.classList.remove('is-active');
+    hamburger.setAttribute('aria-expanded', 'false');
+    navLinks.classList.remove('is-open');
+    if (navOverlay) navOverlay.classList.remove('is-active');
+    document.body.style.overflow = '';
+  }
+
+  function toggleMobileNav() {
+    if (!hamburger || !navLinks) return;
+    const isOpen = navLinks.classList.toggle('is-open');
+    hamburger.classList.toggle('is-active', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+    if (navOverlay) navOverlay.classList.toggle('is-active', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  }
+
   if (hamburger) {
-    hamburger.addEventListener('click', () => {
-      hamburger.classList.toggle('is-active');
-      navLinks.classList.toggle('is-open');
-      if (navOverlay) navOverlay.classList.toggle('is-active');
-      document.body.style.overflow = navLinks.classList.contains('is-open') ? 'hidden' : '';
-    });
+    hamburger.setAttribute('aria-expanded', 'false');
+    hamburger.addEventListener('click', toggleMobileNav);
   }
 
   if (navOverlay) {
-    navOverlay.addEventListener('click', () => {
-      hamburger.classList.remove('is-active');
-      navLinks.classList.remove('is-open');
-      navOverlay.classList.remove('is-active');
-      document.body.style.overflow = '';
-    });
+    navOverlay.addEventListener('click', closeMobileNav);
   }
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeMobileNav();
+    }
+  });
 
   // Close mobile nav on link click
   document.querySelectorAll('.nav__link').forEach(link => {
     link.addEventListener('click', () => {
-      if (navLinks.classList.contains('is-open')) {
-        hamburger.classList.remove('is-active');
-        navLinks.classList.remove('is-open');
-        if (navOverlay) navOverlay.classList.remove('is-active');
-        document.body.style.overflow = '';
+      if (navLinks && navLinks.classList.contains('is-open')) {
+        closeMobileNav();
       }
     });
   });
