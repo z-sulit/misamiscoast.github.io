@@ -5,7 +5,7 @@
 
 ## 1. Introduction
 
-This document provides a revised website planner flow for **The Misamis Coast**, an umbrella brand that integrates four distinct yet complementary businesses: **Alfredo Seafood House**, **Brush & Brew Caffè**, **Our Sweet Inspiration (Souvenir Shop)**, and **Gabriella’s Beach Resort**. This version reflects the updated business descriptions and social media integrations, positioning the collective as a premier destination for "Eat • Sip • Stay" experiences in Misamis Occidental.
+This document provides a revised website planner flow for **The Misamis Coast**, an umbrella brand that integrates four distinct yet complementary businesses: **Alfredo Seafood House**, **Brush & Brew Caffè**, **Our Sweet Inspiration (Souvenir Shop)**, and **Gabriela’s Beach Resort**. This version reflects the updated business descriptions and social media integrations, positioning the collective as a premier destination for "Eat • Sip • Stay" experiences in Misamis Occidental.
 
 ## 2. Branding & Identity
 
@@ -50,7 +50,7 @@ A grid of four interactive cards representing the core businesses.
 1.  **Alfredo Seafood House**: "Fresh seafood from the farm. We only serve fresh seafood dishes!"
 2.  **Brush & Brew Caffè**: "Classic café warmth meets bold brews, creative energy, and handcrafted treasures."
 3.  **Our Sweet Inspiration**: "Local souvenirs and sweet treats to take home."
-4.  **Gabriella’s Beach Resort**: "Your serene coastal sanctuary for relaxation."
+4.  **Gabriela’s Beach Resort**: "Your serene coastal sanctuary for relaxation."
 
 *   **Animations**:
     *   **Staggered Entrance**: Cards slide up one by one as the user scrolls.
@@ -83,7 +83,7 @@ A grid of four interactive cards representing the core businesses.
     *   Direct link to the Facebook page for new arrivals.
 *   **Animation**: A horizontal "scrolling marquee" of featured products to give the feel of browsing a physical shop.
 
-### 5.4. Beach Resort: Gabriella’s Beach Resort
+### 5.4. Beach Resort: Gabriela’s Beach Resort
 *   **Focus**: Tranquility and Information.
 *   **Content**: 
     *   Evocative descriptions of the Aloran coastline.
