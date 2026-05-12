@@ -993,6 +993,17 @@ p {
   border: 2px solid var(--sand-dark);
 }
 
+.contact-card__logos {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.contact-card__logos .contact-card__logo {
+  margin-bottom: 0;
+}
+
 .contact-card__title {
   font-size: 1.2rem;
   margin-bottom: var(--space-xs);
