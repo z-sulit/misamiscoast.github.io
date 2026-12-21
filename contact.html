@@ -1,193 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us — The Misamis Coast</title>
-  <meta name="description"
-    content="Get in touch with The Misamis Coast — centralized contact for Alfredo Seafood House, Brush & Brew Caffè, Our Sweet Inspiration, and Gabriela's Beach Resort.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact &amp; Directions | The Misamis Coast</title>
+  <meta name="description" content="Phone numbers, addresses, Facebook pages, and Google Maps for Alfredo Seafood House, Brush & Brew Caffè, Our Sweet Inspiration, and Gabriela's Beach Resort.">
   <meta name="keywords" content="Contact Misamis Coast, Jimenez Misamis Occidental contact, Aloran resort inquiries">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3D5B'/%3E%3Cpath d='M5 19c3-3 6-3 9 0s6 3 9 0 3-1 4-2' fill='none' stroke='%23FFF9F2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Navigation -->
-  <nav class="nav" id="main-nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__brand">The Misamis Coast</a>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html" class="nav__link">Home</a></li>
-        <li><a href="dining.html" class="nav__link">Dining</a></li>
-        <li><a href="coffee.html" class="nav__link">Coffee</a></li>
-        <li><a href="souvenirs.html" class="nav__link">Souvenirs</a></li>
-        <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
-        <li><a href="contact.html" class="nav__link nav__link--active">Contact</a></li>
-      </ul>
-      <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+  <header class="site-header">
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__brand">The Misamis Coast</a>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="dining.html" class="nav__link">Dining</a></li>
+          <li><a href="coffee.html" class="nav__link">Coffee</a></li>
+          <li><a href="souvenirs.html" class="nav__link">Souvenirs</a></li>
+          <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
+          <li><a href="contact.html" class="nav__link nav__link--active" aria-current="page">Contact</a></li>
+        </ul>
+        <button type="button" class="nav__menu-btn" id="menu-toggle" aria-controls="nav-links" aria-expanded="false">
+          <span class="nav__menu-label">Menu</span>
+          <span class="nav__menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
   <div class="nav-overlay" id="nav-overlay"></div>
 
-  <!-- Hero -->
-  <section class="hero hero--short" id="contact-hero" style="min-height: 45vh;">
-    <div class="hero__bg" style="background-image: url('BeachHouse/improvh.jfif');"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <h1 class="hero__title">Get in Touch</h1>
-      <p class="hero__subtitle">We'd love to hear from you. Reach out to any of our coastal businesses below.</p>
-    </div>
-  </section>
+  <main id="main-content">
+    <section class="hero hero--compact" id="contact-hero">
+      <img
+        class="hero__img"
+        src="BeachHouse/improvh.jfif"
+        width="768"
+        height="1024"
+        alt="Beachfront cottage at Gabriela's Beach Resort in Aloran"
+        fetchpriority="high"
+        decoding="async">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__inner">
+          <span class="hero__meta">Jimenez &amp; Aloran</span>
+          <h1 class="hero__title">Contact &amp; Directions</h1>
+          <p class="hero__subtitle">Tap any phone number to call directly, or message our Facebook pages for table bookings, daily specials, and cottage availability.</p>
+        </div>
+      </div>
+    </section>
 
-  <!-- Contact Cards -->
-  <section class="section" id="contact-cards">
-    <div class="container">
-      <div class="contact-grid">
-
-        <!-- Alfredo Seafood House & Brush & Brew Caffè -->
-        <div class="contact-card fade-in stagger-1" id="contact-alfredo-brushnbrew">
-          <div class="contact-card__logos" aria-label="Alfredo Seafood House and Brush & Brew Caffè logos">
-            <img src="Logos/AlfredoSeafoodHouse.jpg" alt="Alfredo Seafood House" class="contact-card__logo">
-            <img src="Logos/BrushBew.jpg" alt="Brush &amp; Brew Caffè" class="contact-card__logo">
-          </div>
-          <h3 class="contact-card__title">Alfredo Seafood House &amp; Brush &amp; Brew Caffè</h3>
-          <div class="contact-card__info">
-            <p>📍 Ozamiz - Oroquieta National Hwy, Jimenez, 7204 Misamis Occidental</p>
-            <p><strong>For bookings and Reservations, you may contact us at:</strong></p>
-            <p>📞 <a href="tel:09177111346">0917 711 1346</a></p>
-            <p>📞 <a href="tel:09297050904">0929 705 0904</a></p>
-            <p>📞 <a href="tel:0885642205">(088) 564 2205</a></p>
-            <p>📱 <a href="https://www.facebook.com/alfredoseafoodhouse/" target="_blank" rel="noopener">Alfredo Seafood House Facebook</a></p>
-            <p>📱 <a href="https://www.facebook.com/profile.php?id=61559117474760" target="_blank" rel="noopener">Brush &amp; Brew Caffè Facebook</a></p>
-          </div>
+    <section class="section" id="contact-cards">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Direct Contacts</span>
+          <h2>Reach our businesses</h2>
         </div>
 
-        <!-- Our Sweet Inspiration -->
-        <div class="contact-card fade-in stagger-3" id="contact-sweetinspiration">
-          <img src="Logos/OurSweetInspirations.jpg" alt="Our Sweet Inspiration" class="contact-card__logo">
-          <h3 class="contact-card__title">Our Sweet Inspiration</h3>
-          <div class="contact-card__info">
-            <p>📍 Ozamiz - Oroquieta National Hwy, Jimenez, 7204 Misamis Occidental</p>
-            <p>📱 <a href="https://www.facebook.com/oursweetinspiration" target="_blank" rel="noopener">Visit us on
-                Facebook</a></p>
+        <div class="contact-grid">
+          <article class="contact-card contact-card--wide reveal" id="contact-alfredo-brushnbrew">
+            <div class="contact-card__logos">
+              <img src="images/opt/logo-alfredo.jpg" alt="Alfredo Seafood House logo" width="320" height="320" class="contact-card__logo" loading="lazy" decoding="async">
+              <img src="Logos/BrushBew.jpg" alt="Brush and Brew Caffè logo" width="1080" height="1080" class="contact-card__logo" loading="lazy" decoding="async">
+            </div>
+            <h3>Alfredo Seafood House &amp; Brush &amp; Brew Caffè</h3>
+            <p class="contact-card__address">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Ozamiz - Oroquieta National Hwy, Jimenez, 7204 Misamis Occidental</span>
+            </p>
+            <p style="margin: 0; font-weight: 600; color: var(--ocean-deep);">For bookings and reservations:</p>
+            <div class="contact-links">
+              <a class="contact-link" href="tel:+639177111346">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9.1 10.8a16 16 0 0 0 4.1 4.1l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+                <span>0917 711 1346</span>
+              </a>
+              <a class="contact-link" href="tel:+639297050904">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9.1 10.8a16 16 0 0 0 4.1 4.1l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+                <span>0929 705 0904</span>
+              </a>
+              <a class="contact-link" href="tel:+63885642205">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9.1 10.8a16 16 0 0 0 4.1 4.1l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+                <span>(088) 564 2205</span>
+              </a>
+              <a class="contact-link" href="https://www.facebook.com/alfredoseafoodhouse/" target="_blank" rel="noopener noreferrer">Alfredo Seafood House Facebook</a>
+              <a class="contact-link" href="https://www.facebook.com/profile.php?id=61559117474760" target="_blank" rel="noopener noreferrer">Brush &amp; Brew Caffè Facebook</a>
+            </div>
+          </article>
+
+          <article class="contact-card reveal" id="contact-sweetinspiration">
+            <img src="Logos/OurSweetInspirations.jpg" alt="Our Sweet Inspiration logo" width="720" height="539" class="contact-card__logo" loading="lazy" decoding="async">
+            <h3>Our Sweet Inspiration</h3>
+            <p class="contact-card__address">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Ozamiz - Oroquieta National Hwy, Jimenez, 7204 Misamis Occidental</span>
+            </p>
+            <div class="contact-links">
+              <a class="contact-link" href="https://www.facebook.com/oursweetinspiration" target="_blank" rel="noopener noreferrer">Our Sweet Inspiration Facebook</a>
+            </div>
+          </article>
+
+          <article class="contact-card reveal" id="contact-gabriellas">
+            <img src="Logos/BeachResortLOGO.jpg" alt="Gabriela's Beach Resort logo" width="1260" height="638" class="contact-card__logo" loading="lazy" decoding="async">
+            <h3>Gabriela's Beach Resort</h3>
+            <p class="contact-card__address">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Brgy. Makawa, Aloran, Philippines, 7204</span>
+            </p>
+            <div class="contact-links">
+              <a class="contact-link" href="tel:+639177111342">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9.1 10.8a16 16 0 0 0 4.1 4.1l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+                <span>0917 711 1342</span>
+              </a>
+              <a class="contact-link" href="https://www.facebook.com/share/1Mx5q8Y8vo/" target="_blank" rel="noopener noreferrer">Gabriela's Beach Resort Facebook</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact-general">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Planning a Visit</span>
+          <h2>Quickest way to reach us</h2>
+          <p class="lead">Call the numbers above for same-day reservations, or message any of our Facebook pages for current availability, daily specials, and directions. We typically reply within 24 hours.</p>
+          <div class="tide-rule" aria-hidden="true"><span class="tide-rule__mark">~</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact-map">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Maps</span>
+          <h2>Find us along the coast</h2>
+        </div>
+
+        <div class="maps-grid">
+          <div class="map-card reveal">
+            <h3>Jimenez Highway Stops</h3>
+            <p class="map-card__addr">Alfredo Seafood House, Brush &amp; Brew Caffè &amp; Our Sweet Inspiration (Ozamiz-Oroquieta National Hwy, Jimenez, 7204)</p>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1976!2d123.8509561!3d8.3189725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32550144042b6acb%3A0x5a7d7aa43e5f68a2!2sAlfredo%20Seafood%20House!5e0!3m2!1sen!2sph!4v1711612800000"
+                width="600"
+                height="375"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Alfredo Seafood House, Jimenez, Misamis Occidental">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <h3>Gabriela's Beach Resort</h3>
+            <p class="map-card__addr">Brgy. Makawa, Aloran, Misamis Occidental, 7204</p>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7904!2d123.8369421!3d8.3918764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x325502d6a00fc1df%3A0x4381226a13dd8d7f!2sMakawa%2C%20Aloran%2C%20Misamis%20Occidental!5e0!3m2!1sen!2sph!4v1711612800000"
+                width="600"
+                height="375"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Gabriela's Beach Resort, Brgy. Makawa, Aloran">
+              </iframe>
+            </div>
           </div>
         </div>
-
-        <!-- Gabriela's Beach Resort -->
-        <div class="contact-card fade-in stagger-4" id="contact-gabriellas">
-          <img src="Logos/BeachResortLOGO.jpg" alt="Gabriela's Beach Resort" class="contact-card__logo">
-          <h3 class="contact-card__title">Gabriela's Beach Resort</h3>
-          <div class="contact-card__info">
-            <p>📍 Brgy. Makawa, Aloran, Philippines, 7204</p>
-            <p>📞 <a href="tel:09177111342">0917 711 1342</a></p>
-            <p>📱 <a href="https://www.facebook.com/share/1Mx5q8Y8vo/" target="_blank" rel="noopener">Visit us on
-                Facebook</a></p>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- General Inquiries -->
-  <section class="section section--alt" id="contact-general">
-    <div class="container">
-      <div class="text-center fade-in" style="max-width: 650px; margin: 0 auto;">
-        <span class="story__label">General Inquiries</span>
-        <h2 style="margin-top: var(--space-xs); margin-bottom: var(--space-md);">We're Here for You</h2>
-        <p style="font-size: 1.05rem;">
-          For general inquiries about The Misamis Coast and our integrated experiences,
-          feel free to reach out through any of our Facebook pages above.
-          We typically respond within 24 hours.
-        </p>
-        <div class="divider">
-          <span class="divider__icon">💬</span>
-        </div>
-        <p style="font-size: 1.05rem; color: var(--text-muted);">
-          Planning a visit? We recommend messaging us on Facebook for the most
-          up-to-date information on availability, specials, and directions.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Map Section -->
-  <section class="section" id="contact-map">
-    <div class="container">
-      <h2 class="text-center fade-in" style="margin-bottom: var(--space-md);">Find Us</h2>
-      <p class="text-center fade-in"
-        style="color: var(--text-muted); margin-bottom: var(--space-lg); max-width: 600px; margin-left: auto; margin-right: auto;">
-        Our businesses are located along <strong>Ozamiz–Oroquieta National Hwy, Jimenez, 7204 Misamis
-          Occidental</strong>
-      </p>
-      <div class="map-container fade-in">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1976!2d123.8509561!3d8.3189725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32550144042b6acb%3A0x5a7d7aa43e5f68a2!2sAlfredo%20Seafood%20House!5e0!3m2!1sen!2sph!4v1711612800000"
-          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="Map showing Alfredo Seafood House, Jimenez, Misamis Occidental">
-        </iframe>
-      </div>
-
-      <h3 class="text-center fade-in"
-        style="margin-top: var(--space-xl); margin-bottom: var(--space-sm); color: var(--ocean-deep);">Gabriela's Beach
-        Resort</h3>
-      <p class="text-center fade-in"
-        style="color: var(--text-muted); margin-bottom: var(--space-md); margin-left: auto; margin-right: auto;">
-        Brgy. Makawa, Aloran, Philippines, 7204
-      </p>
-      <div class="map-container fade-in">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7904!2d123.8369421!3d8.3918764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x325502d6a00fc1df%3A0x4381226a13dd8d7f!2sMakawa%2C%20Aloran%2C%20Misamis%20Occidental!5e0!3m2!1sen!2sph!4v1711612800000"
-          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="Map showing Gabriela's Beach Resort, Brgy. Makawa, Aloran">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer class="footer" id="main-footer">
     <div class="container">
       <div class="footer__grid">
         <div>
           <p class="footer__brand">The Misamis Coast</p>
-          <p class="footer__tagline">Eat &bull; Sip &bull; Stay by the Coast</p>
-          <p style="font-size: 0.9rem; color: var(--sand-dark); max-width: 300px;">A premier destination connecting
-            Jimenez and Aloran for unforgettable coastal experiences.</p>
+          <p class="footer__tagline">Eat &middot; Sip &middot; Stay by the Coast</p>
+          <p class="footer__desc">Four family-run coastal stops linking Jimenez and Aloran in Misamis Occidental.</p>
         </div>
         <div>
-          <p class="footer__heading">Explore</p>
-          <a href="dining.html" class="footer__link">Dining</a>
-          <a href="coffee.html" class="footer__link">Coffee</a>
-          <a href="souvenirs.html" class="footer__link">Souvenirs</a>
-          <a href="resort.html" class="footer__link">Beach Resort</a>
+          <p class="footer__heading">Places</p>
+          <ul class="footer__list">
+            <li><a href="dining.html" class="footer__link">Alfredo Seafood House</a></li>
+            <li><a href="coffee.html" class="footer__link">Brush &amp; Brew Caffè</a></li>
+            <li><a href="souvenirs.html" class="footer__link">Our Sweet Inspiration</a></li>
+            <li><a href="resort.html" class="footer__link">Gabriela's Beach Resort</a></li>
+            <li><a href="contact.html" class="footer__link">Contact &amp; Maps</a></li>
+          </ul>
         </div>
         <div>
-          <p class="footer__heading">Connect</p>
-          <a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank"
-            rel="noopener">Alfredo's Facebook</a>
-          <a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank"
-            rel="noopener">Brush &amp; Brew Facebook</a>
-          <a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener">Our
-            Sweet Inspiration Facebook</a>
-          <a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank"
-            rel="noopener">Gabriela's Resort Facebook</a>
-        </div>
-        <div>
-          <p class="footer__heading">Info</p>
-          <a href="contact.html" class="footer__link">Contact Us</a>
+          <p class="footer__heading">Facebook Pages</p>
+          <ul class="footer__list">
+            <li><a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener noreferrer">Alfredo Seafood House</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener noreferrer">Brush &amp; Brew Caffè</a></li>
+            <li><a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener noreferrer">Our Sweet Inspiration</a></li>
+            <li><a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener noreferrer">Gabriela's Beach Resort</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>&copy; 2026 The Misamis Coast. All rights reserved.</p>
+        <p>&copy; 2026 The Misamis Coast. Jimenez &amp; Aloran, Misamis Occidental.</p>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
-
 </html>

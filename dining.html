@@ -2,173 +2,172 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alfredo Seafood House — Fresh Seafood | The Misamis Coast</title>
-  <meta name="description" content="Alfredo Seafood House in Jimenez, Misamis Occidental — serving only the freshest seafood dishes straight from the farm to your plate.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alfredo Seafood House | Fresh Seafood in Jimenez</title>
+  <meta name="description" content="Alfredo Seafood House in Jimenez, Misamis Occidental serves fresh farm-to-plate seafood dishes, Bilao platters, scallops, and shrimp.">
   <meta name="keywords" content="Best seafood Jimenez, fresh seafood Misamis Occidental, Alfredo Seafood House, farm to plate seafood">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3D5B'/%3E%3Cpath d='M5 19c3-3 6-3 9 0s6 3 9 0 3-1 4-2' fill='none' stroke='%23FFF9F2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Navigation -->
-  <nav class="nav" id="main-nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__brand">The Misamis Coast</a>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html" class="nav__link">Home</a></li>
-        <li><a href="dining.html" class="nav__link nav__link--active">Dining</a></li>
-        <li><a href="coffee.html" class="nav__link">Coffee</a></li>
-        <li><a href="souvenirs.html" class="nav__link">Souvenirs</a></li>
-        <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
-        <li><a href="contact.html" class="nav__link">Contact</a></li>
-      </ul>
-      <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+  <header class="site-header">
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__brand">The Misamis Coast</a>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="dining.html" class="nav__link nav__link--active" aria-current="page">Dining</a></li>
+          <li><a href="coffee.html" class="nav__link">Coffee</a></li>
+          <li><a href="souvenirs.html" class="nav__link">Souvenirs</a></li>
+          <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+        <button type="button" class="nav__menu-btn" id="menu-toggle" aria-controls="nav-links" aria-expanded="false">
+          <span class="nav__menu-label">Menu</span>
+          <span class="nav__menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
   <div class="nav-overlay" id="nav-overlay"></div>
 
-  <!-- Hero -->
-  <section class="hero hero--short" id="dining-hero">
-    <div class="hero__bg" style="background-image: url('AlfredoDiningPic/1.png');"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <img src="Logos/AlfredoSeafoodHouse.jpg" alt="Alfredo Seafood House Logo" class="hero__logo">
-      <h1 class="hero__title">Alfredo Seafood House</h1>
-      <p class="hero__subtitle">We only serve fresh seafood dishes — straight from the farm to your plate.</p>
-    </div>
-  </section>
-
-  <!-- Story Section -->
-  <section class="section" id="dining-story">
-    <div class="container">
-      <div class="story-section">
-        <div class="story__text slide-in-left">
-          <span class="story__label">Our Promise</span>
-          <h2>Farm-Fresh, Always</h2>
-          <p>At Alfredo Seafood House, freshness isn't just a promise — it's a way of life. Our seafood comes straight from local farms and the bountiful waters surrounding Jimenez, Misamis Occidental.</p>
-          <p>Every dish is prepared to highlight the natural flavors of the sea, from our signature Bilao platters to perfectly grilled scallops and succulent shrimp.</p>
-        </div>
-        <div class="story__image slide-in-right">
-          <img src="AlfredoDiningPic/2.png" alt="Fresh seafood at Alfredo Seafood House" loading="lazy">
+  <main id="main-content">
+    <section class="hero hero--short" id="dining-hero">
+      <img
+        class="hero__img"
+        src="images/opt/dining-1.jpg"
+        width="1080"
+        height="1080"
+        alt="Fresh seafood platter prepared at Alfredo Seafood House"
+        fetchpriority="high"
+        decoding="async">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__inner">
+          <img src="images/opt/logo-alfredo.jpg" alt="Alfredo Seafood House logo" width="320" height="320" class="hero__logo" decoding="async">
+          <h1 class="hero__title">Alfredo Seafood House</h1>
+          <p class="hero__subtitle">We only serve fresh seafood dishes, straight from local farms and surrounding waters to your plate in Jimenez.</p>
+          <div class="hero__actions">
+            <a href="https://www.facebook.com/alfredoseafoodhouse/photos" class="btn btn--primary" target="_blank" rel="noopener noreferrer">See Daily Specials on Facebook</a>
+            <a href="contact.html#contact-alfredo-brushnbrew" class="btn btn--ghost-light">Book a Table</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Menu Highlights Marquee -->
-  <section class="section section--alt" id="dining-gallery">
-    <div class="container">
-      <h2 class="text-center fade-in" style="margin-bottom: var(--space-xs);">Menu Highlights</h2>
-      <p class="text-center fade-in" style="color: var(--text-muted); margin-bottom: var(--space-lg); max-width: 500px; margin-left: auto; margin-right: auto;">Seasonal catches and signature dishes — follow us on Facebook for today's specials.</p>
-    </div>
-
-    <div class="marquee-wrapper">
-      <div class="marquee" id="dining-marquee">
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/1.png" alt="Alfredo Seafood House dish" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/2.png" alt="Fresh seafood platter" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/3.png" alt="Seafood specialty" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/4.png" alt="Grilled seafood" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/5.png" alt="Chef's special" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/6.png" alt="Seafood feast" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/7.png" alt="Fresh daily specials" loading="lazy">
-        </div>
-        <!-- Duplicate for seamless loop -->
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/1.png" alt="Alfredo Seafood House dish" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/2.png" alt="Fresh seafood platter" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/3.png" alt="Seafood specialty" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/4.png" alt="Grilled seafood" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/5.png" alt="Chef's special" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/6.png" alt="Seafood feast" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="AlfredoDiningPic/7.png" alt="Fresh daily specials" loading="lazy">
+    <section class="section" id="dining-story">
+      <div class="container">
+        <div class="story-section reveal">
+          <div class="story__text">
+            <span class="eyebrow">Farm to Plate</span>
+            <h2>Fresh catch from local farms and waters</h2>
+            <p>Our kitchen works with local farms and fishermen around Jimenez, Misamis Occidental so every order hits the table fresh.</p>
+            <p>From shared Bilao platters to grilled scallops, shrimp, fish, and crab, dishes are seasoned to highlight the natural flavor of the catch.</p>
+          </div>
+          <div class="story__media">
+            <div class="story__frame">
+              <img src="images/opt/dining-2.jpg" alt="Freshly cooked seafood served at Alfredo Seafood House" width="1080" height="1080" loading="lazy" decoding="async">
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="text-center fade-in" style="padding-top: var(--space-xl);">
-      <a href="https://www.facebook.com/alfredoseafoodhouse/photos" class="btn btn--primary" target="_blank" rel="noopener">
-        View More on Facebook →
-      </a>
-    </div>
-  </section>
-
-  <!-- Freshness Promise -->
-  <section class="section section--dark text-center" id="dining-promise">
-    <div class="container">
-      <div class="fade-in">
-        <h2 style="color: var(--sand-light);">From the Sea, For You</h2>
-        <div class="divider" style="margin: var(--space-md) auto;">
-          <span class="divider__icon">🦐</span>
+    <section class="section section--alt" id="dining-gallery">
+      <div class="container">
+        <div class="gallery-bar">
+          <div>
+            <span class="eyebrow">From the Kitchen</span>
+            <h2>Menu Highlights</h2>
+            <p class="lead">Seasonal catches and house platters. Follow our Facebook page for today's menu.</p>
+          </div>
+          <button
+            type="button"
+            class="motion-toggle motion-toggle--marquee"
+            data-marquee-toggle="dining-marquee"
+            aria-pressed="false">
+            Pause gallery
+          </button>
         </div>
-        <p style="color: var(--sand-dark); max-width: 550px; margin: 0 auto; font-size: 1.1rem;">
-          We take pride in the freshest seafood in Jimenez. Every fish, every shrimp, every crab — 
-          handpicked and served with love to bring the coast to your table.
-        </p>
       </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
+      <div class="marquee-wrapper" role="region" aria-label="Alfredo Seafood House dish photos">
+        <div class="marquee" id="dining-marquee">
+          <div class="marquee__item"><img src="images/opt/dining-1.jpg" alt="Signature Bilao seafood platter" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="images/opt/dining-2.jpg" alt="Fresh cooked shrimp and shellfish dish" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="images/opt/dining-3.jpg" alt="House seafood specialty plate" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="images/opt/dining-4.jpg" alt="Grilled seafood dish" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="images/opt/dining-5.jpg" alt="Seasonal kitchen special" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="images/opt/dining-6.jpg" alt="Shared seafood spread" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="images/opt/dining-7.jpg" alt="Fresh daily seafood serving" width="1080" height="1080" loading="lazy" decoding="async"></div>
+
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-1.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-2.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-3.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-4.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-5.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-6.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="images/opt/dining-7.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+
+      <div class="container gallery-cta">
+        <a href="https://www.facebook.com/alfredoseafoodhouse/photos" class="btn btn--primary" target="_blank" rel="noopener noreferrer">See More Photos on Facebook</a>
+      </div>
+    </section>
+
+    <section class="section section--dark text-center" id="dining-promise">
+      <div class="container reveal">
+        <span class="eyebrow">Ozamiz-Oroquieta National Hwy, Jimenez</span>
+        <h2>From the sea to your table</h2>
+        <p style="margin-top: var(--space-sm);">Every fish, shrimp, and crab is handpicked and cooked fresh to order. Call ahead to reserve a table for family meals or group Bilao orders.</p>
+        <div class="tide-rule" aria-hidden="true"><span class="tide-rule__mark">~</span></div>
+        <div style="margin-top: var(--space-lg);">
+          <a href="contact.html#contact-alfredo-brushnbrew" class="btn btn--white">Reservation Numbers &amp; Map</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="footer" id="main-footer">
     <div class="container">
       <div class="footer__grid">
         <div>
           <p class="footer__brand">The Misamis Coast</p>
-          <p class="footer__tagline">Eat &bull; Sip &bull; Stay by the Coast</p>
-          <p style="font-size: 0.9rem; color: var(--sand-dark); max-width: 300px;">A premier destination connecting Jimenez and Aloran for unforgettable coastal experiences.</p>
+          <p class="footer__tagline">Eat &middot; Sip &middot; Stay by the Coast</p>
+          <p class="footer__desc">Four family-run coastal stops linking Jimenez and Aloran in Misamis Occidental.</p>
         </div>
         <div>
-          <p class="footer__heading">Explore</p>
-          <a href="dining.html" class="footer__link">Dining</a>
-          <a href="coffee.html" class="footer__link">Coffee</a>
-          <a href="souvenirs.html" class="footer__link">Souvenirs</a>
-          <a href="resort.html" class="footer__link">Beach Resort</a>
+          <p class="footer__heading">Places</p>
+          <ul class="footer__list">
+            <li><a href="dining.html" class="footer__link">Alfredo Seafood House</a></li>
+            <li><a href="coffee.html" class="footer__link">Brush &amp; Brew Caffè</a></li>
+            <li><a href="souvenirs.html" class="footer__link">Our Sweet Inspiration</a></li>
+            <li><a href="resort.html" class="footer__link">Gabriela's Beach Resort</a></li>
+            <li><a href="contact.html" class="footer__link">Contact &amp; Maps</a></li>
+          </ul>
         </div>
         <div>
-          <p class="footer__heading">Connect</p>
-          <a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener">Alfredo's Facebook</a>
-          <a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener">Brush &amp; Brew Facebook</a>
-          <a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener">Our Sweet Inspiration Facebook</a>
-          <a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener">Gabriela's Resort Facebook</a>
-        </div>
-        <div>
-          <p class="footer__heading">Info</p>
-          <a href="contact.html" class="footer__link">Contact Us</a>
+          <p class="footer__heading">Facebook Pages</p>
+          <ul class="footer__list">
+            <li><a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener noreferrer">Alfredo Seafood House</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener noreferrer">Brush &amp; Brew Caffè</a></li>
+            <li><a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener noreferrer">Our Sweet Inspiration</a></li>
+            <li><a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener noreferrer">Gabriela's Beach Resort</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>&copy; 2026 The Misamis Coast. All rights reserved.</p>
+        <p>&copy; 2026 The Misamis Coast. Jimenez &amp; Aloran, Misamis Occidental.</p>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

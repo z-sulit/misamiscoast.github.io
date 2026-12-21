@@ -2,162 +2,159 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Sweet Inspiration — Souvenirs | The Misamis Coast</title>
-  <meta name="description" content="Our Sweet Inspiration — local souvenirs, sweet treats, and delicacies from Misamis Occidental. Take a piece of the coast home with you.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Our Sweet Inspiration | Souvenirs &amp; Local Treats in Jimenez</title>
+  <meta name="description" content="Our Sweet Inspiration in Jimenez, Misamis Occidental: roquillos, sweet treats, and local souvenirs to bring home.">
   <meta name="keywords" content="Misamis Coast souvenirs, local treats Misamis Occidental, Our Sweet Inspiration, Filipino souvenirs">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3D5B'/%3E%3Cpath d='M5 19c3-3 6-3 9 0s6 3 9 0 3-1 4-2' fill='none' stroke='%23FFF9F2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Navigation -->
-  <nav class="nav" id="main-nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__brand">The Misamis Coast</a>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html" class="nav__link">Home</a></li>
-        <li><a href="dining.html" class="nav__link">Dining</a></li>
-        <li><a href="coffee.html" class="nav__link">Coffee</a></li>
-        <li><a href="souvenirs.html" class="nav__link nav__link--active">Souvenirs</a></li>
-        <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
-        <li><a href="contact.html" class="nav__link">Contact</a></li>
-      </ul>
-      <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+  <header class="site-header">
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__brand">The Misamis Coast</a>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="dining.html" class="nav__link">Dining</a></li>
+          <li><a href="coffee.html" class="nav__link">Coffee</a></li>
+          <li><a href="souvenirs.html" class="nav__link nav__link--active" aria-current="page">Souvenirs</a></li>
+          <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+        <button type="button" class="nav__menu-btn" id="menu-toggle" aria-controls="nav-links" aria-expanded="false">
+          <span class="nav__menu-label">Menu</span>
+          <span class="nav__menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
   <div class="nav-overlay" id="nav-overlay"></div>
 
-  <!-- Hero -->
-  <section class="hero hero--short" id="souvenirs-hero">
-    <div class="hero__bg" style="background-image: url('Souvenir/header_souvenir.jfif');"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <img src="Logos/OurSweetInspirations.jpg" alt="Our Sweet Inspiration Logo" class="hero__logo">
-      <h1 class="hero__title">Our Sweet Inspiration</h1>
-      <p class="hero__subtitle">Local treasures and sweet treats to take home — tangible memories of the coast.</p>
-    </div>
-  </section>
-
-  <!-- Story Section -->
-  <section class="section" id="souvenirs-story">
-    <div class="container">
-      <div class="text-center fade-in" style="max-width: 700px; margin: 0 auto;">
-        <span class="story__label">Take the Coast Home</span>
-        <h2 style="margin-top: var(--space-xs); margin-bottom: var(--space-md);">Sweet Memories, Lovingly Made</h2>
-        <p style="font-size: 1.05rem;">
-          Every souvenir at Our Sweet Inspiration carries a piece of Misamis Occidental's heart.
-          From handcrafted local delicacies to lovingly packaged sweet treats, we make sure 
-          your coastal memories last long after you've left the shore.
-        </p>
-        <p style="font-size: 1.05rem;">
-          Browse our collection of specially curated gifts — perfect for bringing the warmth 
-          of the coast back to your loved ones.
-        </p>
-      </div>
-      <div class="divider">
-        <span class="divider__icon">🍬</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Scrolling Marquee -->
-  <section class="section section--alt" id="souvenirs-marquee">
-    <div class="container">
-      <h2 class="text-center fade-in" style="margin-bottom: var(--space-xs);">Featured Products</h2>
-      <p class="text-center fade-in" style="color: var(--text-muted); margin-bottom: var(--space-lg); max-width: 500px; margin-left: auto; margin-right: auto;">
-        Browse our selection — follow us on Facebook for new arrivals!
-      </p>
-    </div>
-
-    <div class="marquee-wrapper">
-      <div class="marquee" id="product-marquee">
-        <div class="marquee__item">
-          <img src="Souvenir/sou11.jpg" alt="Sweet souvenir treat" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="Souvenir/sou22.jpg" alt="Local delicacy souvenir" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="Souvenir/sou3.jfif" alt="Handcrafted souvenir" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="Souvenir/roquillos.jfif" alt="Roquillos souvenir" loading="lazy">
-        </div>
-        <!-- Duplicate for seamless loop -->
-        <div class="marquee__item">
-          <img src="Souvenir/sou11.jpg" alt="Sweet souvenir treat" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="Souvenir/sou22.jpg" alt="Local delicacy souvenir" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="Souvenir/sou3.jfif" alt="Handcrafted souvenir" loading="lazy">
-        </div>
-        <div class="marquee__item">
-          <img src="Souvenir/roquillos.jfif" alt="Roquillos souvenir" loading="lazy">
+  <main id="main-content">
+    <section class="hero hero--short" id="souvenirs-hero">
+      <img
+        class="hero__img"
+        src="Souvenir/header_souvenir.jfif"
+        width="1080"
+        height="810"
+        alt="Local souvenirs and sweet treats at Our Sweet Inspiration"
+        fetchpriority="high"
+        decoding="async">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__inner">
+          <img src="Logos/OurSweetInspirations.jpg" alt="Our Sweet Inspiration logo" width="720" height="539" class="hero__logo" decoding="async">
+          <h1 class="hero__title">Our Sweet Inspiration</h1>
+          <p class="hero__subtitle">Local souvenirs, roquillos, and sweet treats packed to travel home from Misamis Occidental.</p>
+          <div class="hero__actions">
+            <a href="https://www.facebook.com/oursweetinspiration" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Browse New Arrivals on Facebook</a>
+            <a href="contact.html#contact-sweetinspiration" class="btn btn--ghost-light">Shop Location</a>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="text-center fade-in" style="padding-top: var(--space-xl);">
-      <a href="https://www.facebook.com/oursweetinspiration" class="btn btn--primary" target="_blank" rel="noopener">
-        See New Arrivals on Facebook →
-      </a>
-    </div>
-  </section>
-
-  <!-- Visit CTA -->
-  <section class="section section--dark text-center" id="souvenirs-cta">
-    <div class="container">
-      <div class="fade-in">
-        <h2 style="color: var(--sand-light);">Every Gift Tells a Coastal Story</h2>
-        <div class="divider" style="margin: var(--space-md) auto;">
-          <span class="divider__icon">🌺</span>
+    <section class="section" id="souvenirs-story">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Take the Coast Home</span>
+          <h2>Pasalubong &amp; local favorites</h2>
+          <p class="lead">From crisp roquillos and packaged sweets to small keepsakes from Misamis Occidental, stop in before heading back on the Ozamiz-Oroquieta highway.</p>
+          <div class="tide-rule" aria-hidden="true"><span class="tide-rule__mark">~</span></div>
         </div>
-        <p style="color: var(--sand-dark); max-width: 550px; margin: 0 auto; font-size: 1.1rem;">
-          Visit Our Sweet Inspiration in person and discover the sweetest souvenirs 
-          Misamis Occidental has to offer. Your loved ones will thank you.
-        </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
+    <section class="section section--alt" id="souvenirs-marquee">
+      <div class="container">
+        <div class="gallery-bar">
+          <div>
+            <span class="eyebrow">On the Shelves</span>
+            <h2>Featured Souvenirs &amp; Sweets</h2>
+            <p class="lead">Follow our Facebook page to see fresh batches and new arrivals.</p>
+          </div>
+          <button
+            type="button"
+            class="motion-toggle motion-toggle--marquee"
+            data-marquee-toggle="product-marquee"
+            aria-pressed="false">
+            Pause gallery
+          </button>
+        </div>
+      </div>
+
+      <div class="marquee-wrapper" role="region" aria-label="Featured souvenir photos">
+        <div class="marquee" id="product-marquee">
+          <div class="marquee__item"><img src="Souvenir/sou11.jpg" alt="Packaged sweet souvenir treat" width="2048" height="1536" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="Souvenir/sou22.jpg" alt="Local delicacy gift pack" width="981" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="Souvenir/sou3.jfif" alt="Handcrafted local souvenir" width="2048" height="1259" loading="lazy" decoding="async"></div>
+          <div class="marquee__item"><img src="Souvenir/roquillos.jfif" alt="Roquillos local pastry pack" width="1080" height="719" loading="lazy" decoding="async"></div>
+
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="Souvenir/sou11.jpg" alt="" width="2048" height="1536" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="Souvenir/sou22.jpg" alt="" width="981" height="1080" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="Souvenir/sou3.jfif" alt="" width="2048" height="1259" loading="lazy" decoding="async"></div>
+          <div class="marquee__item marquee__item--dup" aria-hidden="true"><img src="Souvenir/roquillos.jfif" alt="" width="1080" height="719" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+
+      <div class="container gallery-cta">
+        <a href="https://www.facebook.com/oursweetinspiration" class="btn btn--primary" target="_blank" rel="noopener noreferrer">See New Arrivals on Facebook</a>
+      </div>
+    </section>
+
+    <section class="section section--dark text-center" id="souvenirs-cta">
+      <div class="container reveal">
+        <span class="eyebrow">Ozamiz-Oroquieta National Hwy, Jimenez</span>
+        <h2>Right beside Alfredo's &amp; Brush &amp; Brew</h2>
+        <p style="margin-top: var(--space-sm);">Pick up sweets and gifts in the same stop as lunch or coffee. Check our map for directions along the highway.</p>
+        <div class="tide-rule" aria-hidden="true"><span class="tide-rule__mark">~</span></div>
+        <div style="margin-top: var(--space-lg);">
+          <a href="contact.html#contact-map" class="btn btn--white">Open Highway Map</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="footer" id="main-footer">
     <div class="container">
       <div class="footer__grid">
         <div>
           <p class="footer__brand">The Misamis Coast</p>
-          <p class="footer__tagline">Eat &bull; Sip &bull; Stay by the Coast</p>
-          <p style="font-size: 0.9rem; color: var(--sand-dark); max-width: 300px;">A premier destination connecting Jimenez and Aloran for unforgettable coastal experiences.</p>
+          <p class="footer__tagline">Eat &middot; Sip &middot; Stay by the Coast</p>
+          <p class="footer__desc">Four family-run coastal stops linking Jimenez and Aloran in Misamis Occidental.</p>
         </div>
         <div>
-          <p class="footer__heading">Explore</p>
-          <a href="dining.html" class="footer__link">Dining</a>
-          <a href="coffee.html" class="footer__link">Coffee</a>
-          <a href="souvenirs.html" class="footer__link">Souvenirs</a>
-          <a href="resort.html" class="footer__link">Beach Resort</a>
+          <p class="footer__heading">Places</p>
+          <ul class="footer__list">
+            <li><a href="dining.html" class="footer__link">Alfredo Seafood House</a></li>
+            <li><a href="coffee.html" class="footer__link">Brush &amp; Brew Caffè</a></li>
+            <li><a href="souvenirs.html" class="footer__link">Our Sweet Inspiration</a></li>
+            <li><a href="resort.html" class="footer__link">Gabriela's Beach Resort</a></li>
+            <li><a href="contact.html" class="footer__link">Contact &amp; Maps</a></li>
+          </ul>
         </div>
         <div>
-          <p class="footer__heading">Connect</p>
-          <a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener">Alfredo's Facebook</a>
-          <a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener">Brush &amp; Brew Facebook</a>
-          <a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener">Our Sweet Inspiration Facebook</a>
-          <a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener">Gabriela's Resort Facebook</a>
-        </div>
-        <div>
-          <p class="footer__heading">Info</p>
-          <a href="contact.html" class="footer__link">Contact Us</a>
+          <p class="footer__heading">Facebook Pages</p>
+          <ul class="footer__list">
+            <li><a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener noreferrer">Alfredo Seafood House</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener noreferrer">Brush &amp; Brew Caffè</a></li>
+            <li><a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener noreferrer">Our Sweet Inspiration</a></li>
+            <li><a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener noreferrer">Gabriela's Beach Resort</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>&copy; 2026 The Misamis Coast. All rights reserved.</p>
+        <p>&copy; 2026 The Misamis Coast. Jimenez &amp; Aloran, Misamis Occidental.</p>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

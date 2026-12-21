@@ -2,191 +2,278 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Misamis Coast — Eat • Sip • Stay by the Coast</title>
-  <meta name="description" content="Discover The Misamis Coast — fresh seafood, artisan coffee, local souvenirs, and a serene beach resort across Jimenez and Aloran, Misamis Occidental.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Misamis Coast | Eat, Sip, and Stay in Misamis Occidental</title>
+  <meta name="description" content="Fresh seafood, Italian-inspired coffee, local sweets, and a beachfront stay across Jimenez and Aloran, Misamis Occidental.">
   <meta name="keywords" content="Best seafood Jimenez, Artisan coffee Misamis Occidental, Aloran beach resort, Misamis Coast, Misamis Occidental tourism">
-  <meta property="og:title" content="The Misamis Coast — Eat • Sip • Stay by the Coast">
-  <meta property="og:description" content="Fresh seafood, artisan coffee, local treasures, and coastal relaxation in Misamis Occidental.">
+  <meta property="og:title" content="The Misamis Coast | Eat, Sip, and Stay by the Coast">
+  <meta property="og:description" content="Four coastal stops across Jimenez and Aloran: Alfredo Seafood House, Brush & Brew Caffè, Our Sweet Inspiration, and Gabriela's Beach Resort.">
   <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3D5B'/%3E%3Cpath d='M5 19c3-3 6-3 9 0s6 3 9 0 3-1 4-2' fill='none' stroke='%23FFF9F2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Navigation -->
-  <nav class="nav" id="main-nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__brand">The Misamis Coast</a>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html" class="nav__link nav__link--active">Home</a></li>
-        <li><a href="dining.html" class="nav__link">Dining</a></li>
-        <li><a href="coffee.html" class="nav__link">Coffee</a></li>
-        <li><a href="souvenirs.html" class="nav__link">Souvenirs</a></li>
-        <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
-        <li><a href="contact.html" class="nav__link">Contact</a></li>
-      </ul>
-      <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-  </nav>
+  <header class="site-header">
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__brand">The Misamis Coast</a>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html" class="nav__link nav__link--active" aria-current="page">Home</a></li>
+          <li><a href="dining.html" class="nav__link">Dining</a></li>
+          <li><a href="coffee.html" class="nav__link">Coffee</a></li>
+          <li><a href="souvenirs.html" class="nav__link">Souvenirs</a></li>
+          <li><a href="resort.html" class="nav__link">Beach Resort</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+        <button type="button" class="nav__menu-btn" id="menu-toggle" aria-controls="nav-links" aria-expanded="false">
+          <span class="nav__menu-label">Menu</span>
+          <span class="nav__menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
   <div class="nav-overlay" id="nav-overlay"></div>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="hero__bg" style="background-image: url('images/hero/Beach_hero.png');"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <h1 class="hero__title">Discover the Flavors and Shores of Misamis Occidental</h1>
-      <p class="hero__subtitle">Fresh seafood, artisan coffee, and relaxing beach escapes across Jimenez and Aloran.</p>
-      <span class="hero__tagline">Eat &bull; Sip &bull; Stay</span>
-    </div>
-    <div class="hero__scroll-hint">Scroll</div>
-  </section>
-
-  <!-- Tagline Section -->
-  <section class="section text-center" id="intro">
-    <div class="container">
-      <div class="fade-in" style="max-width: 620px; margin: 0 auto;">
-        <p class="tagline" style="font-size: 1.5rem; margin-bottom: var(--space-sm);">Eat &bull; Sip &bull; Stay by the Coast</p>
-        <p style="color: var(--text-muted); line-height: 1.8; font-size: 1.05rem;">
-          Four unique experiences woven into one coastal destination. From the freshest catch of the sea to artisan coffee, handcrafted souvenirs, and tranquil beach sunsets.
-        </p>
-      </div>
-      <div class="divider">
-        <span class="divider__icon">~</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Brand Cards -->
-  <section class="section section--alt" id="brands">
-    <div class="container">
-      <h2 class="text-center fade-in" style="margin-bottom: var(--space-xl);">Our Coastal Family</h2>
-      <div class="brand-cards">
-
-        <!-- Alfredo Seafood House -->
-        <a href="dining.html" class="brand-card fade-in stagger-1" id="card-dining">
-          <img src="Logos/AlfredoSeafoodHouse.jpg" alt="Alfredo Seafood House Logo" class="brand-card__logo">
-          <h3 class="brand-card__title">Alfredo Seafood House</h3>
-          <p class="brand-card__desc">Fresh seafood from the farm. We only serve fresh seafood dishes!</p>
-          <span class="brand-card__link">Explore Dining</span>
-        </a>
-
-        <!-- Brush & Brew Caffè -->
-        <a href="coffee.html" class="brand-card fade-in stagger-2" id="card-coffee">
-          <img src="Logos/BrushBew.jpg" alt="Brush &amp; Brew Caffè Logo" class="brand-card__logo">
-          <h3 class="brand-card__title">Brush &amp; Brew Caffè</h3>
-          <p class="brand-card__desc">Classic café warmth meets bold brews, creative energy, and handcrafted treasures.</p>
-          <span class="brand-card__link">Explore Coffee</span>
-        </a>
-
-        <!-- Our Sweet Inspiration -->
-        <a href="souvenirs.html" class="brand-card fade-in stagger-3" id="card-souvenirs">
-          <img src="Logos/OurSweetInspirations.jpg" alt="Our Sweet Inspiration Logo" class="brand-card__logo">
-          <h3 class="brand-card__title">Our Sweet Inspiration</h3>
-          <p class="brand-card__desc">Local souvenirs and sweet treats to take home.</p>
-          <span class="brand-card__link">Explore Souvenirs</span>
-        </a>
-
-        <!-- Gabriela's Beach Resort -->
-        <a href="resort.html" class="brand-card fade-in stagger-4" id="card-resort">
-          <img src="Logos/BeachResortLOGO.jpg" alt="Gabriela's Beach Resort Logo" class="brand-card__logo">
-          <h3 class="brand-card__title">Gabriela's Beach Resort</h3>
-          <p class="brand-card__desc">Your serene coastal sanctuary for relaxation.</p>
-          <span class="brand-card__link">Explore Resort</span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Quick Highlights Section -->
-  <section class="section" id="highlights">
-    <div class="container">
-      <div class="story-section">
-        <div class="story__text slide-in-left">
-          <span class="story__label">Farm to Plate</span>
-          <h2>The Freshest Catch, Every Day</h2>
-          <p>At Alfredo Seafood House, we believe in serving only the freshest seafood — straight from the farms and the sea to your plate. Every dish tells a story of Jimenez's rich maritime heritage.</p>
-          <a href="dining.html" class="btn btn--primary" style="align-self: flex-start; margin-top: var(--space-sm);">Discover Our Menu</a>
-        </div>
-        <div class="story__image slide-in-right">
-          <img src="AlfredoDiningPic/1.png" alt="Fresh seafood platter at Alfredo Seafood House" loading="lazy">
+  <main id="main-content">
+    <section class="hero" id="hero">
+      <img
+        class="hero__img"
+        src="images/opt/beach-hero.jpg"
+        srcset="images/opt/beach-hero-sm.jpg 800w, images/opt/beach-hero.jpg 1600w"
+        sizes="100vw"
+        width="1600"
+        height="1200"
+        alt="Shoreline along the Misamis Occidental coast"
+        fetchpriority="high"
+        decoding="async">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__inner">
+          <span class="hero__meta">Jimenez &amp; Aloran, Misamis Occidental</span>
+          <h1 class="hero__title">Eat, sip, and stay along the Misamis coast.</h1>
+          <p class="hero__subtitle">Fresh farm-to-plate seafood, Italian-inspired coffee, local sweets to bring home, and quiet beachfront cottages along the highway from Jimenez to Aloran.</p>
+          <div class="hero__actions">
+            <a href="#brands" class="btn btn--primary">See Our Four Stops</a>
+            <a href="contact.html" class="btn btn--ghost-light">Phone &amp; Directions</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section section--alt" id="highlight-coffee">
-    <div class="container">
-      <div class="story-section story-section--reverse">
-        <div class="story__text slide-in-right">
-          <span class="story__label">Italian Inspired</span>
-          <h2>Where Every Sip Sparks Imagination</h2>
-          <p>Brush &amp; Brew Caffè merges Italian espresso passion with artistic creativity. Enjoy bold brews, explore our Art Corner filled with handcrafted keepsakes, and find inspiration in a cozy nook by the coast.</p>
-          <a href="coffee.html" class="btn btn--outline" style="align-self: flex-start; margin-top: var(--space-sm);">Visit the Caffè &amp; Art Corner</a>
+    <section class="section section--alt" id="brands">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Four Sister Stops</span>
+          <h2>One coastal route, four local businesses</h2>
+          <p class="lead">Three stops sit together along the Ozamiz-Oroquieta National Highway in Jimenez, with our beachfront resort just up the coast in Aloran.</p>
         </div>
-        <div class="story__image slide-in-left">
-          <img src="BrushnBrew/drinls_triple.jfif" alt="Signature drinks at Brush and Brew Caffè" loading="lazy">
-          <img src="BrushnBrew/artc3.jfif" alt="Art Corner handcrafted keepsakes" loading="lazy" style="margin-top: var(--space-sm);">
+
+        <div class="stops-grid">
+          <a href="dining.html" class="stop-card reveal" id="card-dining">
+            <div>
+              <div class="stop-card__head">
+                <img src="images/opt/logo-alfredo.jpg" alt="" width="320" height="320" class="stop-card__logo" loading="lazy" decoding="async">
+                <div>
+                  <span class="stop-card__town">Jimenez</span>
+                  <h3 class="stop-card__title">Alfredo Seafood House</h3>
+                </div>
+              </div>
+              <p class="stop-card__desc" style="margin-top: var(--space-sm);">Fresh seafood straight from local farms and surrounding waters. Bilao platters, grilled scallops, shrimp, and seasonal catches.</p>
+            </div>
+            <span class="stop-card__action">See Alfredo's Dining</span>
+          </a>
+
+          <a href="coffee.html" class="stop-card reveal" id="card-coffee">
+            <div>
+              <div class="stop-card__head">
+                <img src="Logos/BrushBew.jpg" alt="" width="1080" height="1080" class="stop-card__logo" loading="lazy" decoding="async">
+                <div>
+                  <span class="stop-card__town">Jimenez</span>
+                  <h3 class="stop-card__title">Brush &amp; Brew Caffè</h3>
+                </div>
+              </div>
+              <p class="stop-card__desc" style="margin-top: var(--space-sm);">Espresso drinks, traditional sikwate, and a quiet Art Corner filled with handmade local pieces.</p>
+            </div>
+            <span class="stop-card__action">Visit Brush &amp; Brew</span>
+          </a>
+
+          <a href="souvenirs.html" class="stop-card reveal" id="card-souvenirs">
+            <div>
+              <div class="stop-card__head">
+                <img src="Logos/OurSweetInspirations.jpg" alt="" width="720" height="539" class="stop-card__logo" loading="lazy" decoding="async">
+                <div>
+                  <span class="stop-card__town">Jimenez</span>
+                  <h3 class="stop-card__title">Our Sweet Inspiration</h3>
+                </div>
+              </div>
+              <p class="stop-card__desc" style="margin-top: var(--space-sm);">Roquillos, local sweets, and gift packs ready to take home from your trip through Misamis Occidental.</p>
+            </div>
+            <span class="stop-card__action">Browse Souvenirs</span>
+          </a>
+
+          <a href="resort.html" class="stop-card reveal" id="card-resort">
+            <div>
+              <div class="stop-card__head">
+                <img src="Logos/BeachResortLOGO.jpg" alt="" width="1260" height="638" class="stop-card__logo" loading="lazy" decoding="async">
+                <div>
+                  <span class="stop-card__town">Brgy. Makawa, Aloran</span>
+                  <h3 class="stop-card__title">Gabriela's Beach Resort</h3>
+                </div>
+              </div>
+              <p class="stop-card__desc" style="margin-top: var(--space-sm);">Beachfront cottages facing the Mindanao Sea, direct shoreline access, and wide sunset views.</p>
+            </div>
+            <span class="stop-card__action">View Gabriela's Resort</span>
+          </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Beach CTA -->
-  <section class="parallax-section" id="beach-cta">
-    <div class="parallax-bg" style="background-image: url('BeachHouse/improvh.jfif');" data-speed="0.3"></div>
-    <div class="hero__overlay" style="background: linear-gradient(180deg, rgba(11,61,91,0.3), rgba(11,61,91,0.6));"></div>
-    <div class="parallax-content scale-in">
-      <h2 style="color: var(--ocean-deep);">Escape to the Coast</h2>
-      <p style="color: var(--text-body); margin-top: var(--space-sm);">Gabriela's Beach Resort offers a tranquil sanctuary along the Aloran shoreline. Let the rhythm of the waves wash your worries away.</p>
-      <a href="resort.html" class="btn btn--primary" style="margin-top: var(--space-md);">Explore the Resort</a>
-    </div>
-  </section>
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="story-section reveal">
+          <div class="story__text">
+            <span class="eyebrow">Farm to Plate</span>
+            <h2>Fresh catch served every day in Jimenez</h2>
+            <p>At Alfredo Seafood House, we serve only fresh seafood dishes sourced from local farms and the waters around Jimenez. Pull up a table for shared Bilao platters, grilled scallops, and shrimp cooked to let the catch speak for itself.</p>
+            <a href="dining.html" class="btn btn--primary">View Alfredo's Dishes</a>
+          </div>
+          <div class="story__media">
+            <div class="story__frame">
+              <img src="images/opt/dining-1.jpg" alt="Fresh seafood platter at Alfredo Seafood House" width="1080" height="1080" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Footer -->
+    <section class="section section--alt" id="highlight-coffee">
+      <div class="container">
+        <div class="story-section story-section--media-left reveal">
+          <div class="story__media">
+            <div class="story__pair">
+              <div class="story__frame">
+                <img src="BrushnBrew/drinls_triple.jfif" alt="Three iced signature drinks at Brush and Brew Caffè" width="928" height="921" loading="lazy" decoding="async">
+              </div>
+              <div class="story__frame">
+                <img src="BrushnBrew/artc3.jfif" alt="Handmade keepsakes in the Art Corner" width="1080" height="2019" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+          <div class="story__text">
+            <span class="eyebrow">Italian Inspired</span>
+            <h2>Coffee, sikwate, and an art nook under one roof</h2>
+            <p>Brush &amp; Brew Caffè pairs the espresso tradition of <em>Caffé Lorenzo</em> with Filipino favorites like sikwate and chocnut. Take your cup over to the Art Corner to browse handcrafted pieces made nearby.</p>
+            <a href="coffee.html" class="btn btn--outline">See the Caffè &amp; Art Corner</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-stories-section" id="blog-stories">
+      <video
+        id="stories-bg-video"
+        class="blog-stories-video"
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="images/opt/fallback-blog.jpg"
+        aria-hidden="true">
+        <source src="images/hero/blog_bg.mp4" type="video/mp4">
+      </video>
+
+      <div class="container blog-stories-inner">
+        <div class="blog-stories-top">
+          <div>
+            <span class="eyebrow">From the Coast</span>
+            <h2>Stories &amp; Highlights</h2>
+          </div>
+          <button
+            type="button"
+            class="motion-toggle motion-toggle--on-dark"
+            data-video-toggle="stories-bg-video"
+            aria-pressed="false">
+            Pause background video
+          </button>
+        </div>
+
+        <article class="blog-card reveal" id="blog-card-1">
+          <div class="blog-card__image-wrap">
+            <img src="images/opt/promo-highlight.jpg" alt="Sample promotion banner placeholder for upcoming coastal specials" width="1200" height="848" class="blog-card__img" loading="lazy" decoding="async">
+          </div>
+          <div class="blog-card__body">
+            <span class="blog-card__tag">Sample Promo</span>
+            <h3 class="blog-card__title">A Taste of the Misamis Coast</h3>
+            <p class="blog-card__excerpt">Seasonal promos and coastal updates from Jimenez and Aloran will be posted here. For today's specials, check our Facebook pages or stop by along the highway.</p>
+            <a href="contact.html" class="blog-card__cta">See our locations &amp; Facebook pages</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-banner" id="beach-cta">
+      <img
+        class="feature-banner__img"
+        src="BeachHouse/improvh.jfif"
+        alt="Beachfront view at Gabriela's Beach Resort in Aloran"
+        width="768"
+        height="1024"
+        loading="lazy"
+        decoding="async">
+      <div class="feature-banner__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="feature-banner__card reveal">
+          <span class="eyebrow">Brgy. Makawa, Aloran</span>
+          <h2>Stay by the shore at Gabriela's</h2>
+          <p>Step out from our beachfront cottages straight onto the sand along the Aloran coastline. Quiet mornings, open water, and sunset views over the Mindanao Sea.</p>
+          <div class="feature-banner__actions">
+            <a href="resort.html" class="btn btn--primary">View Gabriela's Resort</a>
+            <a href="contact.html#contact-gabriellas" class="btn btn--outline">Call for Inquiries</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="footer" id="main-footer">
     <div class="container">
       <div class="footer__grid">
         <div>
           <p class="footer__brand">The Misamis Coast</p>
-          <p class="footer__tagline">Eat &bull; Sip &bull; Stay by the Coast</p>
-          <p style="font-size: 0.9rem; color: var(--sand-dark); max-width: 300px;">
-            A premier destination connecting Jimenez and Aloran for unforgettable coastal experiences.
-          </p>
+          <p class="footer__tagline">Eat &middot; Sip &middot; Stay by the Coast</p>
+          <p class="footer__desc">Four family-run coastal stops linking Jimenez and Aloran in Misamis Occidental.</p>
         </div>
         <div>
-          <p class="footer__heading">Explore</p>
-          <a href="dining.html" class="footer__link">Dining</a>
-          <a href="coffee.html" class="footer__link">Coffee</a>
-          <a href="souvenirs.html" class="footer__link">Souvenirs</a>
-          <a href="resort.html" class="footer__link">Beach Resort</a>
+          <p class="footer__heading">Places</p>
+          <ul class="footer__list">
+            <li><a href="dining.html" class="footer__link">Alfredo Seafood House</a></li>
+            <li><a href="coffee.html" class="footer__link">Brush &amp; Brew Caffè</a></li>
+            <li><a href="souvenirs.html" class="footer__link">Our Sweet Inspiration</a></li>
+            <li><a href="resort.html" class="footer__link">Gabriela's Beach Resort</a></li>
+            <li><a href="contact.html" class="footer__link">Contact &amp; Maps</a></li>
+          </ul>
         </div>
         <div>
-          <p class="footer__heading">Connect</p>
-          <a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener">Alfredo's Facebook</a>
-          <a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener">Brush &amp; Brew Facebook</a>
-          <a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener">Our Sweet Inspiration Facebook</a>
-          <a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener">Gabriela's Resort Facebook</a>
-        </div>
-        <div>
-          <p class="footer__heading">Info</p>
-          <a href="contact.html" class="footer__link">Contact Us</a>
+          <p class="footer__heading">Facebook Pages</p>
+          <ul class="footer__list">
+            <li><a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__link" target="_blank" rel="noopener noreferrer">Alfredo Seafood House</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61559117474760" class="footer__link" target="_blank" rel="noopener noreferrer">Brush &amp; Brew Caffè</a></li>
+            <li><a href="https://www.facebook.com/oursweetinspiration" class="footer__link" target="_blank" rel="noopener noreferrer">Our Sweet Inspiration</a></li>
+            <li><a href="https://www.facebook.com/share/1Mx5q8Y8vo/" class="footer__link" target="_blank" rel="noopener noreferrer">Gabriela's Beach Resort</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>&copy; 2026 The Misamis Coast. All rights reserved.</p>
-        <div class="footer__socials">
-          <a href="https://www.facebook.com/alfredoseafoodhouse/" class="footer__social-link" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-        </div>
+        <p>&copy; 2026 The Misamis Coast. Jimenez &amp; Aloran, Misamis Occidental.</p>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
