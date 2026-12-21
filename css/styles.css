@@ -896,6 +896,28 @@ p:last-child {
   text-underline-offset: 4px;
 }
 
+.blog-empty {
+  background: var(--sand-lightest);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.blog-empty__title {
+  color: var(--ocean-deep);
+}
+
+.blog-empty__text {
+  color: var(--text-body);
+  max-width: 52ch;
+  margin-bottom: 0;
+}
+
 /* Motion pause/play control (R-39) */
 .motion-toggle {
   display: inline-flex;
